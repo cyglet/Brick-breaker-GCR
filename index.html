@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Brick Breaker - projekt zaliczeniowy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="top-bar">
+        <h1>Brick Breaker - projekt zaliczeniowy</h1>
+        <div class="controls">
+          <label for="levelSelect">Poziom:</label>
+          <select id="levelSelect">
+            <option value="1">Poziom 1 (łatwy)</option>
+            <option value="2">Poziom 2 (średni)</option>
+            <option value="3">Poziom 3 (trudny)</option>
+          </select>
+          <button id="restartBtn">Nowa gra</button>
+        </div>
+      </header>
+
+      <p class="instructions">
+        Sterowanie: <strong>strzałki lewo/prawo</strong> – ruch paletki,
+        <strong>R</strong> – restart gry.
+      </p>
+
+      <div id="game-container" class="game-wrapper"></div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
